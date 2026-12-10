@@ -4,6 +4,5 @@ default.jupyterlab-workspace
 *.zip
 results_bundle/
 data/external_s1/
-data/processed/
 __pycache__/
 .ipynb_checkpoints/
