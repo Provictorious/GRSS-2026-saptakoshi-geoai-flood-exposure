@@ -1,6 +1,6 @@
 # Saptakoshi GeoAI — Flood Susceptibility Modelling and Critical-Infrastructure Exposure Mapping
  
-**Authors:** Navid Al Faiyaz Provi · Jameel Ahmed
+**Authors:** Navid Al Faiyaz Provi 
  
 **Course:** Earth Observation and GeoAI for Climate-Resilient Urban Systems — IEEE GRSS School 2026  
 **Host:** Interdisciplinary Transformation University (IT:U), Linz, Austria  
@@ -384,7 +384,7 @@ A free NASA Earthdata account is enough for the Alaska Satellite Facility (ASF) 
  
 ## 17. License, citation and acknowledgements
  
-**Authors:** Navid Al Faiyaz Provi and Jameel Ahmed.
+**Authors:** Navid Al Faiyaz Provi
  
 This project was carried out for the course *Earth Observation and GeoAI for Climate-Resilient Urban Systems — IEEE GRSS School 2026*, hosted by the Interdisciplinary Transformation University (IT:U), Linz, Austria, and submitted to Dr. Shaily Gandhi.
  
@@ -395,7 +395,7 @@ If you use this work, please cite it as:
 ```bibtex
 @software{saptakoshi_geoai_2026,
   title  = {Saptakoshi GeoAI: Multi-Sensor Flood Susceptibility Modelling and Critical-Infrastructure Exposure Mapping},
-  author = {Provi, Navid Al Faiyaz and Ahmed, Jameel},
+  author = {Provi, Navid Al Faiyaz},
   year   = {2026},
   note   = {Research prototype developed for the IEEE GRSS School 2026 (Earth Observation and GeoAI for Climate-Resilient Urban Systems), Interdisciplinary Transformation University (IT:U), Linz, Austria}
 }
