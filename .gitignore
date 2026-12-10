@@ -1,0 +1,23 @@
+# data and generated products (re-created by the notebook)
+data/
+outputs/
+results_bundle/
+*.zip
+executed.ipynb
+# environments / caches
+geoai_env/
+.ipynb_checkpoints/
+__pycache__/
+.env
+
+
+# macOS & JupyterLab
+.DS_Store
+**/.DS_Store
+default.jupyterlab-workspace
+
+# Archives & heavy intermediate arrays
+*.zip
+results_bundle/
+data/external_s1/
+data/processed/
